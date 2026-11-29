@@ -16,5 +16,3 @@ Verificados: despliegue público, API health HTTP 200, consultas de productos y 
 ## Estructura prevista de entrega
 `frontend/`, `backend/`, `deploy/`, `docs/`, `postman/`, `scripts/`. El ZIP previo se conserva como respaldo. El código fuente actualizado debe incorporarse desde las copias efectivamente utilizadas para el despliegue; este README no certifica que ya estén subidas.
 
-## Seguridad
-No versionar claves SSH, archivos PEM, contraseñas, JWT, archivos .env reales ni capturas con secretos. Usar datos ficticios y HTTPS para uso fuera de una demostración controlada.
