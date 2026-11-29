@@ -20,3 +20,27 @@ id_ed25519*
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Dependencias y compilaciones
+node_modules/
+dist/
+target/
+*.jar
+*.class
+
+# Seguridad y credenciales
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+siames_aws
+siames.env
+
+# Archivos temporales
+*.bak
+*.log
+.idea/
+.vscode/
